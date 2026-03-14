@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+ultralytics
+google-genai
+requests
+python-multipart
+opencv-python
+numpy
+python-dotenv
+groq

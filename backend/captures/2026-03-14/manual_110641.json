@@ -1,0 +1,8 @@
+{
+    "id": "manual_110641",
+    "timestamp": "2026-03-14T11:06:41.575957",
+    "plant": "Tomato",
+    "disease": "Early blight",
+    "recommendation": "## \ud83c\udf3f Tomato \u2013 Early Blight Treatment\n\n**Cause:** Fungus *Alternaria solani*, spreads in warm/wet conditions.\n\n**Symptoms:** Dark brown spots with yellow rings (target-board pattern) on lower leaves.\n\n**\ud83c\udf31 Organic Treatment:**\n- Neem oil spray (2 tbsp per litre water, weekly)\n- Copper-based fungicide\n\n**\ud83d\udc8a Chemical Treatment:**\n- Chlorothalonil (every 7\u201310 days)\n- Mancozeb 75% WP\n\n**\ud83d\udee1\ufe0f Prevention:**\n- Remove infected lower leaves\n- Avoid overhead watering\n- Rotate crops every season",
+    "image_url": "http://localhost:8000/captures/2026-03-14/manual_110641.jpg"
+}

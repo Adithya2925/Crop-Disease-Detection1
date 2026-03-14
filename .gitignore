@@ -1,0 +1,6 @@
+ml/__pycache__
+__pycache__/
+*.pyc
+.env
+ml/PlantVillage
+frontend/node_modules
